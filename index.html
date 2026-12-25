@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>One Line, One Island</title>
+<meta name="description" content="Four animated stories drawn with one line, to review the events of British history."><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baskervville:ital@0;1&family=Courier+Prime&display=swap"><link rel="stylesheet" href="style.css"></head><body>
+<header id="bar"><button id="back" hidden>Stories</button><span id="hud" role="img"></span><button id="snd" aria-pressed="true">Sound on</button></header>
+<div id="stage"><canvas id="cv" role="img" aria-label=""></canvas></div>
+<main id="main">
+<section id="home"><h1>One Line, One Island</h1><p>British history, from Stonehenge to Charles III, drawn with one line. A story stops when it needs your help. Three mistakes, and the line breaks.</p><button class="go" id="start">Start</button><img class="ens" src="logo.png" width="289" height="273" alt="École Normale Supérieure"></section>
+<section id="menu" hidden><h2>Choose a story</h2><div id="rows"></div><div id="mine" hidden></div></section>
+<section id="tell" hidden><p id="say" aria-live="polite"></p><button class="go" id="on">Go on</button></section>
+<section id="ask" hidden><div id="sent"></div><p id="q"></p><div id="opts"></div><p id="why" role="status"></p><button class="go" id="nx" hidden>Go on</button></section>
+<section id="fin" hidden><h2 id="fh"></h2><p id="ft"></p><div id="rev"></div><button class="go" id="fb"></button><div id="res"></div></section>
+</main>
+<script src="line.js"></script><script src="scenes.js"></script><script src="draw.js"></script><script src="stories.js"></script><script src="game.js"></script></body></html>
